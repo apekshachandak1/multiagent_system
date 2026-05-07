@@ -1,0 +1,33 @@
+# Environment variables — never commit real credentials
+backend/.env
+
+# Python
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+.Python
+*.egg-info/
+dist/
+build/
+.venv/
+venv/
+env/
+
+# Logs — uncomment below line to exclude logs from git
+# backend/logs/
+
+# ChromaDB local data
+backend/chroma_data/
+
+# Node
+frontend/node_modules/
+frontend/build/
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Test artifacts
+backend/test_results.txt
+multiagent-rag/questions.txt.backup

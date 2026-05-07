@@ -1,0 +1,468 @@
+================================================================
+        MULTI-AGENT RAG SYSTEM — COMPLETE PROJECT EXPLANATION
+================================================================
+
+
+----------------------------------------------------------------
+1. PROBLEM STATEMENT
+----------------------------------------------------------------
+
+Problem:
+Most business data is stored in relational databases like PostgreSQL.
+To get answers from that data, you need to know SQL — table names,
+column names, JOIN conditions, etc. This is a barrier for non-technical users.
+
+Objective:
+Allow any user to ask a plain English question about the database
+and receive a clear, accurate, human-readable answer — without
+writing a single line of SQL.
+
+Example:
+  User asks  : "Which customer placed the most orders in 2024?"
+  System says: "Alice Johnson placed the most orders in 2024 with a total of 7 orders."
+
+Expected Output for every question:
+  - A natural language answer
+  - The SQL query that was generated and executed
+  - Which tables were used and why
+  - How many rows were returned from the database
+  - Whether a fallback (vector search) was used
+
+
+----------------------------------------------------------------
+2. DATABASE STRUCTURE
+----------------------------------------------------------------
+
+Database Name: ragdb (PostgreSQL)
+
+The database contains 5 tables representing a small Indian business
+with customers, employees, products, orders, and sales data.
+
+
+TABLE 1: customers (50 rows)
+-------------------------------
+Stores information about customers who place orders.
+
+  Column        | Type          | Rule              | Purpose
+  --------------|---------------|-------------------|---------------------------
+  customer_id   | SERIAL        | Primary Key       | Unique ID for each customer
+  name          | VARCHAR(100)  | NOT NULL          | Full name of the customer
+  email         | VARCHAR(150)  | UNIQUE, NOT NULL  | Contact email address
+  city          | VARCHAR(100)  | Optional          | City where customer lives
+  country       | VARCHAR(100)  | Default: 'India'  | Country of the customer
+  created_at    | DATE          | NOT NULL          | Date customer registered
+
+
+TABLE 2: employees (20 rows)
+-------------------------------
+Stores information about company staff who handle orders.
+
+  Column        | Type          | Rule              | Purpose
+  --------------|---------------|-------------------|---------------------------
+  employee_id   | SERIAL        | Primary Key       | Unique ID for each employee
+  name          | VARCHAR(100)  | NOT NULL          | Full name of the employee
+  department    | VARCHAR(100)  | Optional          | Department (Sales, HR, etc.)
+  role          | VARCHAR(100)  | Optional          | Job title
+  salary        | NUMERIC       | Optional          | Monthly salary in INR
+  hire_date     | DATE          | NOT NULL          | Date employee joined
+
+
+TABLE 3: products (30 rows)
+-------------------------------
+Stores the product catalog.
+
+  Column        | Type          | Rule              | Purpose
+  --------------|---------------|-------------------|---------------------------
+  product_id    | SERIAL        | Primary Key       | Unique ID for each product
+  name          | VARCHAR(150)  | NOT NULL          | Product name
+  category      | VARCHAR(100)  | Optional          | Category (Electronics, etc.)
+  price         | NUMERIC       | Optional          | Unit price in INR
+  stock         | INTEGER       | Default: 0        | Available stock quantity
+
+
+TABLE 4: orders (100 rows)
+-------------------------------
+Links customers to employees for each transaction.
+
+  Column        | Type          | Rule                          | Purpose
+  --------------|---------------|-------------------------------|---------------------------
+  order_id      | SERIAL        | Primary Key                   | Unique ID for each order
+  customer_id   | INTEGER       | Foreign Key → customers       | Which customer placed it
+  employee_id   | INTEGER       | Foreign Key → employees       | Which employee handled it
+  order_date    | DATE          | NOT NULL                      | When the order was placed
+  status        | VARCHAR(50)   | Default: 'pending'            | pending/completed/cancelled
+
+
+TABLE 5: sales (150 rows)
+-------------------------------
+Stores individual line items within each order.
+
+  Column        | Type          | Rule                          | Purpose
+  --------------|---------------|-------------------------------|---------------------------
+  sale_id       | SERIAL        | Primary Key                   | Unique ID for each sale
+  order_id      | INTEGER       | Foreign Key → orders          | Which order this belongs to
+  product_id    | INTEGER       | Foreign Key → products        | Which product was sold
+  quantity      | INTEGER       | NOT NULL                      | Number of units sold
+  unit_price    | NUMERIC       | NOT NULL                      | Price per unit at time of sale
+  total_price   | NUMERIC       | Auto-calculated               | quantity x unit_price
+  sale_date     | DATE          | NOT NULL                      | Date of the sale
+
+
+RELATIONSHIPS BETWEEN TABLES:
+-------------------------------
+  customers  ──(one to many)──>  orders
+  employees  ──(one to many)──>  orders
+  orders     ──(one to many)──>  sales
+  products   ──(one to many)──>  sales
+
+  In simple words:
+  - One customer can place many orders
+  - One employee can handle many orders
+  - One order can have many products (sale line items)
+  - Each sale line item belongs to one product
+
+
+BONUS — v_sales_summary VIEW:
+-------------------------------
+A pre-joined database view that combines all 5 tables into one
+flat structure. Used for fast revenue and analytics queries
+without writing complex JOINs every time.
+
+
+----------------------------------------------------------------
+3. FILE STRUCTURE
+----------------------------------------------------------------
+
+multiagent-rag/
+|
+|-- backend/
+|   |-- main.py                    FastAPI app. Receives requests, runs the pipeline.
+|   |-- requirements.txt           All Python packages needed.
+|   |-- .env                       Database credentials (not uploaded to GitHub).
+|   |-- .env.example               Template showing what credentials are needed.
+|   |-- test_questions.py          Script to test 200+ questions automatically.
+|   |
+|   |-- agents/
+|   |   |-- schema_agent.py        Agent 1: Picks relevant tables from the database.
+|   |   |-- sql_agent.py           Agent 2: Generates the SQL query.
+|   |   |-- retriever_agent.py     Agent 3: Executes SQL and gets rows.
+|   |   |-- synthesizer_agent.py   Agent 4: Converts rows to a readable answer.
+|   |   |-- utils.py               Shared JSON parser used by all agents.
+|   |
+|   |-- database/
+|   |   |-- db.py                  PostgreSQL connection and query execution.
+|   |   |-- schema.sql             Creates all 5 tables and inserts seed data.
+|   |
+|   |-- vector_store/
+|   |   |-- chroma_store.py        ChromaDB vector search (fallback when SQL fails).
+|   |
+|   |-- logs/
+|       |-- app.log                Every request and answer is saved here with timestamp.
+|       |-- Tested Q&A.md          Manual test results for 200+ questions.
+|
+|-- frontend/
+    |-- src/
+        |-- App.jsx                React chat UI — sends questions, shows answers.
+        |-- App.css                Dark and light mode styling.
+
+
+----------------------------------------------------------------
+4. COMPLETE TECHNICAL FLOW
+----------------------------------------------------------------
+
+When a user types a question, here is exactly what happens step by step:
+
+
+STEP 1 — User types a question in the browser
+  File: frontend/src/App.jsx
+  The React app sends an HTTP POST request to the backend:
+    POST http://localhost:8000/ask
+    Body: { "question": "Which customer placed the most orders?" }
+
+
+STEP 2 — FastAPI receives the request
+  File: backend/main.py
+  FastAPI is running on port 8000. It receives the question,
+  validates it, and starts the 4-agent pipeline one by one.
+
+
+STEP 3 — Schema Agent runs
+  File: backend/agents/schema_agent.py
+  What it does:
+    - Reads the real database structure (all table and column names)
+      by querying PostgreSQL's information_schema
+    - Sends the schema + user question to the local LLM (llama3.2 via Ollama)
+    - LLM returns which tables are relevant to the question
+    - Filters out any table names the LLM invented (hallucination guard)
+  Output: List of relevant tables and columns
+
+
+STEP 4 — SQL Agent runs
+  File: backend/agents/sql_agent.py
+  What it does:
+    - Receives the relevant tables from Schema Agent
+    - Sends them + the question to the LLM
+    - LLM writes a valid PostgreSQL SELECT query
+    - Handles JOINs, date filters, aggregations, GROUP BY, etc.
+  Output: The SQL query string
+
+
+STEP 5 — Retriever Agent runs
+  File: backend/agents/retriever_agent.py
+  What it does:
+    - Takes the SQL query from SQL Agent
+    - Safety check: blocks any non-SELECT query (no INSERT/UPDATE/DELETE ever runs)
+    - Executes the SQL against PostgreSQL using psycopg2
+    - Returns the raw rows as a list of dictionaries
+    NOTE: No LLM is used here. This is pure database execution.
+  Output: Rows from the database, row count, and any error
+
+
+STEP 6 — Fallback check
+  File: backend/main.py + backend/vector_store/chroma_store.py
+  If SQL returned an error OR returned 0 rows:
+    - ChromaDB is queried using semantic similarity search
+    - Top 5 relevant document chunks are retrieved
+    - LLM generates an answer from those documents
+    - Response is marked as "used_fallback: true"
+
+
+STEP 7 — Synthesizer Agent runs
+  File: backend/agents/synthesizer_agent.py
+  What it does:
+    - Receives the raw database rows
+    - Sends rows + original question to the LLM
+    - LLM writes a clear, friendly, human-readable answer
+    - Handles edge cases: SQL errors, empty results, parse failures
+  Output: Natural language answer + one-line summary
+
+
+STEP 8 — Response sent back to frontend
+  File: backend/main.py
+  The final answer + all intermediate steps are packaged into JSON
+  and sent back to the React frontend.
+  The full request is also written to backend/logs/app.log.
+
+
+STEP 9 — React displays the answer
+  File: frontend/src/App.jsx
+  The UI shows:
+    - The natural language answer
+    - Which tables were used
+    - The SQL that was generated
+    - How many rows were returned
+    - Whether the fallback was used
+    - The question is added to session history
+
+
+FLOW SUMMARY:
+  User Question
+       |
+       v
+  App.jsx  -->  POST /ask  -->  main.py (FastAPI)
+                                    |
+                                    |--> schema_agent.py --> Ollama LLM + PostgreSQL
+                                    |
+                                    |--> sql_agent.py --> Ollama LLM
+                                    |
+                                    |--> retriever_agent.py --> PostgreSQL
+                                    |
+                                    |--> [if SQL fails] chroma_store.py --> ChromaDB
+                                    |
+                                    |--> synthesizer_agent.py --> Ollama LLM
+                                    |
+                                    v
+                               JSON Response --> App.jsx shows answer
+                               logs/app.log  --> request saved
+
+
+----------------------------------------------------------------
+5. AGENT DETAILS
+----------------------------------------------------------------
+
+
+AGENT 1 — Schema Agent (agents/schema_agent.py)
+-------------------------------------------------
+Purpose  : Identify which database tables are needed for the question.
+Input    : User's natural language question
+Output   : Relevant table names, column names, reasoning
+LLM Used : Yes (llama3.2 via Ollama)
+
+How it works:
+  1. Queries PostgreSQL information_schema to get all real table/column names
+  2. Sends schema + question to LLM with strict instructions
+  3. LLM returns which tables are relevant
+  4. Post-processing removes any hallucinated table names
+
+Key feature — Hallucination Guard:
+  The prompt explicitly tells the LLM: "These are the ONLY tables that exist.
+  Do not use any table not in this list." Any invented table is filtered out.
+
+
+AGENT 2 — SQL Agent (agents/sql_agent.py)
+-------------------------------------------------
+Purpose  : Generate a valid PostgreSQL SELECT query.
+Input    : User question + relevant tables from Agent 1
+Output   : SQL query string, explanation, query type
+LLM Used : Yes (llama3.2 via Ollama)
+
+How it works:
+  1. Formats only the relevant tables and columns into a prompt
+  2. Sends to LLM with rules: SELECT only, use only listed tables,
+     handle date functions properly, use JOINs when needed
+  3. Parses the JSON response
+  4. If parsing fails, returns a safe fallback so pipeline doesn't crash
+
+Query types handled: lookup, filter, aggregation, join, temporal
+
+
+AGENT 3 — Retriever Agent (agents/retriever_agent.py)
+-------------------------------------------------
+Purpose  : Execute the SQL and return raw database rows.
+Input    : SQL query from Agent 2
+Output   : Rows (list of dicts), row count, error message if any
+LLM Used : NO — pure database execution only
+
+How it works:
+  1. Reads the SQL string
+  2. Safety check: if first word is not SELECT or WITH, blocks execution
+  3. Runs the query via psycopg2 against PostgreSQL
+  4. Returns rows as Python dictionaries
+
+Security: INSERT, UPDATE, DELETE, DROP, ALTER are all blocked.
+
+
+AGENT 4 — Synthesizer Agent (agents/synthesizer_agent.py)
+-------------------------------------------------
+Purpose  : Convert raw database rows into a human-readable answer.
+Input    : User question + rows from Agent 3 + SQL from Agent 2
+Output   : Natural language answer + one-line summary
+LLM Used : Yes (llama3.2 via Ollama)
+
+How it works:
+  1. Checks for errors first (SQL failed, empty results, parse error)
+     and returns friendly messages for each case
+  2. Takes up to 20 rows (to avoid token overflow)
+  3. Sends rows + question to LLM: "Write a clear answer based on this data"
+  4. If LLM response fails to parse, uses raw text as answer (graceful fallback)
+
+
+HOW AGENTS COMMUNICATE:
+  Agents do not call each other directly.
+  main.py calls them in order and passes the output of one as input to the next:
+
+    schema_result    = schema_agent.run(question)
+    sql_result       = sql_agent.run(question, schema_result)
+    retriever_result = retriever_agent.run(sql_result)
+    synth_result     = synthesizer_agent.run(question, retriever_result, sql_result)
+
+
+LLM CALLS PER REQUEST:
+  Agent 1 (Schema)     : 1 LLM call
+  Agent 2 (SQL)        : 1 LLM call
+  Agent 3 (Retriever)  : 0 LLM calls
+  Agent 4 (Synthesizer): 1 LLM call
+  Total                : 3 LLM calls per request (4 if fallback triggers)
+
+
+----------------------------------------------------------------
+6. API REFERENCE
+----------------------------------------------------------------
+
+The backend exposes 2 endpoints via FastAPI at http://localhost:8000
+
+
+POST /ask
+  Description : Send a question, get an answer
+  Request     : { "question": "Which customer placed the most orders?" }
+  Response    : {
+                  "question": "...",
+                  "answer": "Alice Johnson placed the most orders with 3 orders.",
+                  "summary": "Top customer by order count",
+                  "used_fallback": false,
+                  "intermediate_steps": {
+                    "schema_agent": { "relevant_tables": ["customers", "orders"] },
+                    "sql_agent": { "sql": "SELECT ...", "query_type": "aggregation" },
+                    "retriever_agent": { "row_count": 1, "error": null }
+                  }
+                }
+
+  Error codes:
+    400 — Empty question was sent
+    500 — Unhandled error in the pipeline
+
+
+GET /health
+  Description : Check if the backend is running
+  Response    : { "status": "ok", "message": "Multi-Agent RAG API is running." }
+
+
+Auto-generated API docs (no setup needed):
+  Swagger UI : http://localhost:8000/docs
+  ReDoc      : http://localhost:8000/redoc
+
+
+----------------------------------------------------------------
+7. TECHNOLOGY STACK
+----------------------------------------------------------------
+
+  Layer          | Technology              | Version
+  ---------------|-------------------------|--------
+  Frontend       | React                   | 18
+  HTTP Client    | Axios                   | 1.7
+  Backend        | FastAPI                 | 0.111
+  Server         | Uvicorn                 | 0.29
+  LLM            | Ollama (llama3.2)       | Local
+  Database       | PostgreSQL              | 14+
+  DB Driver      | psycopg2-binary         | 2.9.9
+  Vector Store   | ChromaDB                | 0.5.0
+  Embeddings     | sentence-transformers   | 2.7.0
+  Env Config     | python-dotenv           | 1.0.1
+  Validation     | Pydantic                | 2.7.1
+
+
+----------------------------------------------------------------
+8. TESTING RESULTS
+----------------------------------------------------------------
+
+The system was tested against 235 real-world questions covering
+all 5 tables, all query types, and various complexity levels.
+
+  Result               | Count | Percentage
+  ---------------------|-------|----------
+  Answered correctly   |  201  |   ~85%
+  Failed               |   34  |   ~15%
+
+Failures were mostly caused by:
+  - Complex queries joining 4+ tables at once
+  - Ambiguous phrasing (e.g. "recent orders" without a date)
+  - LLM generating a slightly wrong column alias
+
+All 200+ test questions and their responses are documented in:
+  backend/logs/Tested Q&A.md
+
+
+----------------------------------------------------------------
+9. WHY NOT HOSTED?
+----------------------------------------------------------------
+
+This project uses Ollama to run llama3.2 entirely on your local machine.
+
+Benefits:
+  - No API key required
+  - No cost per request
+  - No data leaves your machine
+  - Works fully offline
+
+Limitation:
+  Hosting this project would require a dedicated GPU server to run
+  LLM inference, which is not configured here.
+  Response time is 5 to 15 seconds per question depending on hardware.
+
+To run it yourself: install Ollama, pull llama3.2, and follow the
+setup steps in the README.
+
+
+================================================================
+                        END OF DOCUMENT
+================================================================

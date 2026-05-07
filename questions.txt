@@ -1,0 +1,206 @@
+All Possible Questions
+
+👥 Customer Questions
+Show all customers from Mumbai who placed orders
+List all customers from Delhi
+List all customers from Chennai
+Which customer placed the most orders?
+List all customers with their total order count
+Show customers from India
+Which city has the most customers?
+Show customers whose name starts with A
+Which customer bought the most products?
+List customers who placed orders in January 2024
+Show newest 10 registered customers
+Which state has the most customers?
+Show customers who ordered in both 2023 and 2024
+List customers with zero orders
+Show customers sorted by name alphabetically
+Which customer placed an order most recently?
+Show all unique cities where customers are located
+How many total customers are there?
+Show total sales grouped by customer city
+What is the average sale per customer?
+Which product was ordered by the most customers?
+Show top 5 customers by total sales amount
+Show all customers from Mumbai who placed orders
+List customers with their total spending
+Show which city generates the most revenue
+Which customer bought which product?
+List customers and the products they ordered
+Which product is most popular in Mumbai?
+How many total customers are there?
+How many customers have placed at least one order?
+Customer Questions	25+
+1. Show top 5 customers by total sales amount         ← JOIN + AGG
+- Who are the top 5 customers by total sales?
+- List all customers from Mumbai
+- How many customers joined in 2024?
+- Which customer placed the most orders?
+- Which city generates the most revenue?
+- Which customer bought the most Electronics?
+
+📦 Order Questions
+Count orders by status (completed, cancelled, pending)
+Show all orders placed in 2024
+List orders placed in January 2024
+How many orders were placed last year?
+Show orders with amount greater than 10000
+Which employee handled the most orders?
+Show top 10 most recent orders
+List all pending orders
+List all cancelled orders
+How many orders are there in total?
+Show total number of orders per month in 2024
+Which month had the most orders in 2023?
+Show orders handled by employee Rajesh Kumar
+List orders with status completed in 2023
+How many orders were cancelled in 2024?
+Show orders sorted by amount highest to lowest
+What is the maximum order amount ever placed?
+What is the minimum order amount?
+How many orders were placed per quarter in 2024?
+Show orders placed on a specific date
+List orders with amount between 5000 and 20000
+How many orders were completed vs cancelled in 2024?
+💰 Sales Questions (25+)
+What is the total revenue in 2024?
+What is the total revenue in 2023?
+What are the average sales per month in 2023?
+What are the average sales per month in 2024?
+Show total sales by month in 2024
+Show total sales by month in 2023
+What is the highest single sale amount?
+Show total sales by product
+What is the average order value?
+Show total revenue by year
+Which month had the highest sales in 2024?
+Which month had the lowest sales in 2023?
+What is the total revenue in Q1 2024?
+What is the total revenue in Q2 2023?
+Show revenue comparison between 2023 and 2024
+What percentage of sales happened in 2024?
+Show daily total sales in January 2024
+Which quarter had the highest revenue in 2023?
+What is the total sales amount for completed orders only?
+Show total revenue generated per employee
+Which day of the week has most sales?
+Show cumulative monthly revenue in 2024
+List all employees in the Sales department with their salaries
+List all employees in the HR department
+List all employees in the IT department
+Show all employees with salary greater than 50000
+Show all employees with salary less than 30000
+Who is the highest paid employee?
+Who is the lowest paid employee?
+List employees hired in 2023
+List employees hired in 2024
+How many employees are there in each department?
+Show top 5 employees by total sales handled
+Which department has the most employees?
+Which department has the highest average salary?
+Show employees sorted by salary highest to lowest
+How many total employees are there?
+List employees who joined in the last year
+Show employees with salary between 40000 and 70000
+Which employee handled the least orders?
+Show total salary expense by department
+List employees sorted by hire date
+Who was the most recently hired employee?
+Who was the first employee hired?
+Show employees and their order count in 2024
+🛒 Product Questions (25+)
+Which product has the highest total quantity sold?
+Show top 10 best selling products
+List all products with their total revenue
+Which product generates the most revenue?
+Show products sold less than 10 units
+What is the average price of all products?
+List products with their total quantity sold
+Which product was sold the most in 2024?
+Which product was sold the most in 2023?
+Show products with price greater than 500
+Show products sorted by revenue highest to lowest
+How many total products are there?
+Which product has never been sold?
+Show total quantity sold per product in 2024
+Which product had the highest revenue in Q1 2024?
+Show products with total revenue greater than 10000
+Show average quantity sold per product
+Which product has the lowest total sales?
+Show products and their total order count
+🔗 Complex Join Questions (20+)
+Which employee handled the most orders?
+Show employees and how many orders they handled
+Show monthly revenue with order count in 2024
+Which department employees generate the most sales?
+List top 5 cities by total order value
+Show employees who handled orders worth more than 100000
+Show total revenue per employee per month in 2024
+Show top performing employee in each department
+📅 Temporal / Date Questions (20+)
+Show all orders placed in 2023
+How many orders were placed last year?
+List orders placed in January 2024
+List orders placed in Q1 2024
+List orders placed in Q2 2023
+What is the total revenue in Q1 2024?
+Which month had the highest sales in 2024?
+Show total sales by month in 2023
+Show revenue comparison between 2023 and 2024
+List employees hired in 2023
+List employees hired in 2024
+Which product was sold the most in 2024?
+Show orders placed between January and March 2024
+How many orders were placed per quarter in 2023?
+Which quarter had the highest revenue?
+Show daily sales total for January 2024
+Show year over year revenue growth
+How many total orders are there?
+How many total employees are there?
+How many total products are there?
+What is the total revenue across all time?
+What is the average order value?
+What is the maximum order amount?
+What is the average salary of all employees?
+How many orders are pending?
+How many orders are completed?
+How many orders are cancelled?
+📌 Grand Total — 160+ Questions
+Category	Count
+Order Questions	25+
+Sales Questions	25+
+Employee Questions	25+
+Complex Join Questions	20+
+Temporal Questions	20+
+Aggregation Questions	15+
+Total	160+
+🎯 Best Questions to Demo in Interview
+These 10 questions best showcase all features:
+3. Which employee handled the most orders?            ← JOIN + COUNT
+4. Show average sales per month in 2023?              ← TEMPORAL + AVG
+5. Count orders by status                             ← GROUP BY
+6. Which product has highest total quantity sold?     ← AGG
+7. Show all employees with salary greater than 50000  ← FILTER
+8. Show total sales by month in 2024                  ← TEMPORAL + GROUP
+10. Show top 5 employees by total sales handled       ← JOIN + AGG
+These 10 cover every required query type from your assignment! 🎯
+**Sales & Revenue**
+- What is the total revenue in 2024?
+- What is the average order value?
+- Total revenue by product category?
+**Products**
+- Which product sold the most?
+- List all Electronics products with price above 10000
+- Which product has the lowest stock?
+**Orders**
+- How many orders were cancelled?
+- List all completed orders in March 2025?
+**Employees**
+- List all employees in the Sales department
+- Who is the highest paid employee?
+- How many employees were hired in 2022?
+- Average salary by department?
+**Joins / Combined**
+- Which employee closed the most sales?
+- Top selling product per category?

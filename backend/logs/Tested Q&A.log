@@ -1,0 +1,883 @@
+  ✓ SUCCESS
+  Answer: The newest 10 registered customers are from February 24, 2025, to October 2, 2024. The top new customer names are Yusuf Morris and Xena Sanchez. These early adopters represent a mix of individuals with birthdays in December (Uday Edwards) and January (Will Stewart), indicating a diverse range of interests and preferences.
+
+[14/235] Testing: Which state has the most customers?...
+  ✓ SUCCESS
+  Answer: The state with the most customers is India, which has 50 customers.
+
+[15/235] Testing: Show customers who ordered in both 2023 and 2024...
+  ✓ SUCCESS
+  Answer: Based on the data, there are 78 customers who have ordered in both 2023 and 2024. This indicates a steady customer base across both years.
+
+[16/235] Testing: List customers with zero orders...
+  ✓ SUCCESS
+  Answer: No relevant documents found in the knowledge base either.
+
+[17/235] Testing: Show customers sorted by name alphabetically...
+  ✓ SUCCESS
+  Answer: The customers are sorted alphabetically by name, with Alice Johnson being the first customer and Iris Taylor being the last customer listed in this sample of 50 rows.
+
+[18/235] Testing: Which customer placed an order most recently?...
+  ✓ SUCCESS
+[19/235] Testing: Show all unique cities where customers are located...
+  ✓ SUCCESS
+  Answer: We have a list of 50 unique cities where our customers are located, with the most represented cities being Delhi (1), Mumbai is not present here but Chennai and Varanasi has more than one record each (2). There is no notable range or trend in these city names.
+
+[20/235] Testing: How many total customers are there?...
+  ✓ SUCCESS
+  Answer: There are a total of 50 customers in our database.
+
+[21/235] Testing: Count orders by status (completed, cancelled, pending)...
+  ✓ SUCCESS
+  Answer: There are a total of 96 orders, consisting of 90 completed orders and 6 cancelled orders. The status distribution indicates that the majority of orders have been successfully completed.
+
+[22/235] Testing: Show all orders placed in 2024...
+  ✓ SUCCESS
+  Answer: No relevant documents found in the knowledge base either.
+
+[23/235] Testing: List orders placed in January 2024...
+  ✓ SUCCESS
+  Answer: No relevant documents found in the knowledge base either.
+
+[24/235] Testing: List orders placed in Q1 2024...
+  ✗ FAILED: HTTP 500
+
+[25/235] Testing: How many orders were placed last year?...
+  ✓ SUCCESS
+  Answer: There were 33 orders placed last year, which corresponds to the year 2023. This indicates a steady demand for products or services during that period.
+
+[26/235] Testing: Show orders with amount greater than 10000...
+  ✓ SUCCESS
+  Answer: The orders with a total value greater than $10,000 include: order #74 ($11,119), order #54 ($12,456), and order #29 ($14,120). There are 66 matching orders in total.
+
+[27/235] Testing: Which employee handled the most orders?...
+  ✓ SUCCESS
+  Answer: The employee who handled the most orders is Rajesh Kumar, with a total of 25 orders. Priya Sharma and Rohan Verma are tied for second place with 24 orders each, while Karan Malhotra has handled 23 orders.
+
+[28/235] Testing: Show top 10 most recent orders...
+  ✓ SUCCESS
+  Answer: No relevant documents found in the knowledge base either.
+
+[29/235] Testing: List all pending orders...
+  ✓ SUCCESS
+  Answer: No relevant documents found in the knowledge base either.
+
+[30/235] Testing: List all cancelled orders...
+  ✓ SUCCESS
+  Answer: No relevant documents found in the knowledge base either.
+
+[31/235] Testing: How many orders are there in total?...
+  ✓ SUCCESS
+  Answer: There are a total of 96 orders in our database.
+
+[32/235] Testing: Show total number of orders per month in 2024...
+  ✓ SUCCESS
+  Answer: No relevant documents found in the knowledge base either.
+
+[33/235] Testing: Which month had the most orders in 2023?...
+  ✓ SUCCESS
+  Answer: The month with the most orders in 2023 was September, December, April, March, October, February, January, July, June, with a total of 24 orders, followed closely by other months with around 2-3 orders each.
+
+[34/235] Testing: Show orders placed between January and June 2024...
+  ✗ FAILED: HTTP 500
+
+[35/235] Testing: What is the average order value?...
+  ✗ FAILED: HTTP 500
+
+[36/235] Testing: Show orders handled by employee Rajesh Kumar...
+  ✓ SUCCESS
+  Answer: Rajesh Kumar handled a total of 25 orders, with all of them marked as completed. This suggests that Rajesh Kumar has excellent order fulfillment rates.
+
+[37/235] Testing: List orders with status completed in 2023...
+  ✓ SUCCESS
+  Answer: There are 60 orders with a status of 'completed' in the year 2023, and each order has a unique combination of customer ID, employee ID, and order date.
+
+[38/235] Testing: How many orders were cancelled in 2024?...
+  ✓ SUCCESS
+  Answer: There were 0 orders cancelled in 2024.
+
+[39/235] Testing: Show orders sorted by amount highest to lowest...
+  ✓ SUCCESS
+  Answer: The top 5 orders by total amount are: order_id 74 with a total_amount of $158,000.00, order_id 41 with a total_amount of $156,000.00, order_id 61 with a total_amount of $154,400.00, and so on. The overall highest amounts indicate large transactions for these specific orders.
+
+[40/235] Testing: What is the maximum order amount ever placed?...
+  ✓ SUCCESS
+  Answer: No relevant documents found in the knowledge base either.
+
+[41/235] Testing: What is the minimum order amount?...
+  ✓ SUCCESS
+  Answer: No relevant documents found in the knowledge base either.
+
+[42/235] Testing: How many orders were placed per quarter in 2024?...
+  ✓ SUCCESS
+  Answer: In 2024, we saw a total of 35 orders placed in Q1, 23 orders in Q2, 19 orders in Q3, and 19 orders in Q4. This suggests a steady decline in order volume throughout the year, with a notable dip in Q3.
+
+[43/235] Testing: Show orders placed on a specific date...
+  ✓ SUCCESS
+  Answer: We found a total of 60 orders placed on January 5th, with order #1 and #2 being repeated from the same day, and all subsequent days having only one order each. On February 3rd, there were two orders for customer #4, and similarly, on February 14th and 28th, two orders for customers #5 and #6 respectively.
+
+[44/235] Testing: List orders with amount between 5000 and 20000...
+  ✓ SUCCESS
+  Answer: 46 orders were placed with a total price between $5000 and $20000, including multiple orders from customers 11 and 15, with the earliest order being on January 12th, 2023, and the latest on December 24th, 2023. The number of orders per month shows an increase in sales during the summer months (June and July) compared to the winter months.
+
+[45/235] Testing: How many orders were completed vs cancelled in 2024?...
+  ✓ SUCCESS
+  Answer: In 2024, a total of 45 orders were completed, with 42 of those being marked as completed and 3 being cancelled. This suggests that about 92% (42/45) of the orders were successfully completed.
+
+[46/235] Testing: 💰 Sales Questions (25+)...
+  ✓ SUCCESS
+  Answer: No relevant documents found in the knowledge base either.
+
+[47/235] Testing: What is the total revenue in 2024?...
+  ✓ SUCCESS
+  Answer: The total revenue for sales made in 2024 was $1,642,641.00.
+
+[48/235] Testing: What is the total revenue in 2023?...
+  ✓ SUCCESS
+  Answer: The total revenue for sales made in 2023 was $1,286,140.00.
+
+[49/235] Testing: What is the total revenue across all years?...
+  ✗ FAILED: HTTP 500
+
+[50/235] Testing: What are the average sales per month in 2023?...
+  ✓ SUCCESS
+  Answer: The average sales per month in 2023 were significantly varied, ranging from as low as $11,633 for July to over $51,650 for March. The highest averages occurred during December ($33,050), August ($28,625), and June ($25,600). On the other hand, February had one of the lowest averages at $14,983. Overall, the data shows a wide range of sales throughout the year, with no clear trend or consistent growth rate.
+
+[51/235] Testing: What are the average sales per month in 2024?...
+  ✓ SUCCESS
+  Answer: The average sales per month in 2024 varied across the year, with a highest average sale of $49,949.25 in March and a lowest of $19,183.33 in February. The overall monthly average sales for 2024 were approximately $24,500. The top five months with the highest average sales were March ($49,949.25), May ($24,900), July ($25,250), September ($32,500), and October ($40,066.67).
+
+[52/235] Testing: Show total sales by month in 2024...
+  ✓ SUCCESS
+  Answer: {
+  "answer": "The total sales by month in 2023 show a steady increase from January to December, with the highest sales in March ($206600) and the lowest in April ($36097). In contrast, 2024 starts strong with $136800 in January and continues with increasing sales throughout the year. The top-selling months in both years are May (2023: $80000, 2024: $149400), followed closely by June (2023: $102400, 2024: $125198). Overall, total sales for 2023 reach $1,233,351 and for 2024 (as of February) are
+
+[53/235] Testing: Show total sales by month in 2023...
+  ✓ SUCCESS
+  Answer: The total sales by month for 2023 show a significant spike in August with $18,000 in sales, followed by September with $7,500 and $4,800 respectively. December had a notable amount of $8,000 in sales, while February saw lower sales at $2,200. The months with the lowest sales in 2023 were October ($2,200) and July ($2,500).
+
+[54/235] Testing: What is the highest single sale amount?...
+  ✓ SUCCESS
+  Answer: No relevant documents found in the knowledge base either.
+
+[55/235] Testing: Show total sales by product...
+  ✓ SUCCESS
+  Answer: The top-selling products are the Ball Pen Set 10, with total sales of 70 units, and the Wireless Mouse, with total sales of 57 units. The product with the lowest total sales is the Water Purifier, with only 1 unit sold. There is a notable trend in sales data for laptops, with several models (Laptop Pro 15) falling within the range of 18 to 19 units sold. Overall, there seems to be an increase in demand for computer peripherals like mice and pens.
+
+[56/235] Testing: What is the average order value?...
+  ✓ SUCCESS
+  Answer: The average order value for this business is approximately $24,838.41, indicating that customers on average spend a significant amount when making a purchase.
+
+[57/235] Testing: Show total revenue by year...
+  ✓ SUCCESS
+  Answer: The total revenue by year shows a steady increase from 2023 to 2025. In 2023, the total revenue was $1.28M, while in 2024 it was $1.64M, and in 2025 it reached $548597.
+
+[58/235] Testing: Which month had the highest sales in 2024?...
+  ✓ SUCCESS
+  Answer: The month with the highest sales in 2024 was March, with total sales of $632,897.00. This represents a significant portion of the year's total sales.
+
+[59/235] Testing: Which month had the lowest sales in 2023?...
+  ✓ SUCCESS
+  Answer: The lowest monthly sales in 2023 occurred in April with a total of $36,097.00 in sales.
+
+[60/235] Testing: What is the total revenue in Q1 2024?...
+  ✓ SUCCESS
+  Answer: The total revenue in Q1 2024 was $431,997.00, resulting from the sales of various products during this quarter.
+
+[61/235] Testing: What is the total revenue in Q2 2023?...
+  ✓ SUCCESS
+  Answer: The total revenue for Q2 2023 is $8500 + $1600 = $10,100 and other revenues are distributed among other orders, but the top three values of total revenue from this data set are $22,000, $15,000, and $7,500.
+
+[62/235] Testing: Show revenue comparison between 2023 and 2024...
+  ✓ SUCCESS
+  Answer: {"answer": "The total revenue for sales in 2023 and 2024 was \$2,928,781 each.", "summary": "Total revenues remained the same across both years."}
+
+[63/235] Testing: What percentage of sales happened in 2024?...
+  ✓ SUCCESS
+  Answer: The majority of sales occurred in the second half of 2024, with some months having higher average total prices than others. The month with the highest average total price was July ($41,500), and the lowest was June ($8,300). Overall, this data suggests a possible fluctuation in sales and prices throughout the year, with an increasing trend towards the end of 2024.
+
+[64/235] Testing: Show daily total sales in January 2024...
+  ✓ SUCCESS
+  Answer: No relevant documents found in the knowledge base either.
+
+[65/235] Testing: Which quarter had the highest revenue in 2023?...
+  ✓ SUCCESS
+  Answer: No relevant documents found in the knowledge base either.
+
+[66/235] Testing: What is the total sales amount for completed orders only?...
+  ✓ SUCCESS
+  Answer: The total sales amount for completed orders is $387,50, indicating a wide range of order values, with the highest being $187,797 and the lowest being just over $2,000. No clear monthly trend can be identified based on this data alone.
+
+[67/235] Testing: Show total sales grouped by customer city...
+  ✓ SUCCESS
+  Answer: No relevant documents found in the knowledge base either.
+
+[68/235] Testing: What is the average sale per customer?...
+  ✓ SUCCESS
+  Answer: No relevant documents found in the knowledge base either.
+
+[69/235] Testing: Show total revenue generated per employee...
+  ✓ SUCCESS
+  Answer: {
+  "answer": "The total revenue generated per employee varies significantly, with the highest being \$946,198 earned by employee 15 and the lowest being \$781,950 for employee 2. The average revenue per employee appears to be around \$874,000.",
+  "summary": "Top-performing employees drive the majority of total revenue."
+}
+
+[70/235] Testing: Which day of the week has most sales?...
+  ✓ SUCCESS
+  Answer: The day of the week with the most sales is Wednesday and Friday, tied for second place, with a total of 22 sales each on these days. Saturday has the least number of sales at 16.
+
+[71/235] Testing: Show cumulative monthly revenue in 2024...
+  ✓ SUCCESS
+  Answer: No relevant documents found in the knowledge base either.
+
+[72/235] Testing: 👨💼 Employee Questions (25+)...
+  ✗ FAILED: HTTP 500
+
+[73/235] Testing: Which employee handled the most orders?...
+  ✗ FAILED: HTTP 500
+
+[74/235] Testing: List all employees in the Sales department with their salari...
+  ✓ SUCCESS
+  Answer: No relevant documents found in the knowledge base either.
+
+[75/235] Testing: List all employees in the HR department...
+  ✓ SUCCESS
+  Answer: The HR department has a total of 3 employees: Ravi Iyer, Ananya Desai, and Meena Joshi.
+
+[76/235] Testing: List all employees in the IT department...
+  ✓ SUCCESS
+  Answer: No relevant documents found in the knowledge base either.
+
+[77/235] Testing: Show all employees with salary greater than 50000...
+  ✓ SUCCESS
+  Answer: No relevant documents found in the knowledge base either.
+
+[78/235] Testing: Show all employees with salary less than 30000...
+  ✓ SUCCESS
+  Answer: No relevant documents found in the knowledge base either.
+
+[79/235] Testing: Who is the highest paid employee?...
+  ✓ SUCCESS
+  Answer: The highest paid employee is Sunita Rao, with a salary of $1000000.
+
+[80/235] Testing: Who is the lowest paid employee?...
+  ✓ SUCCESS
+  Answer: No relevant documents found in the knowledge base either.
+
+[81/235] Testing: List employees hired in 2023...
+  ✓ SUCCESS
+  Answer: {
+  "answer": "The employees hired in 2023 are primarily from the Sales department, with Rajesh Kumar and Karan Malhotra being among the most recent hires. The top roles hired in 2023 are Sales Manager (Rajesh Kumar) and Sales Executive (Karan Malhotra and Priya Sharma). There is a trend of hiring more sales executives, as seen from the repeating names in the results. The average salary for these employees is $60000.00.",
+  "summary": "Sales department hires 2023 update"
+
+[82/235] Testing: List employees hired in 2024...
+  ✓ SUCCESS
+  Answer: The employees hired in 2024 are Priya Sharma, Rajesh Kumar, Karan Malhotra, and Rohan Verma, with a total of 45 employees. The salaries range from $52000 to $85000, with an average salary of $66000.
+
+[83/235] Testing: Show average salary by department...
+  ✗ FAILED: HTTP 500
+
+[84/235] Testing: How many employees are there in each department?...
+  ✓ SUCCESS
+  Answer: The department with the most employees is Engineering, with a total of 5 employees across all teams. Marketing has 4 employees, Finance and Sales have 3 employees each, while HR also has 3 employees. This suggests that engineering and sales are the fastest-growing departments in terms of headcount.
+
+[85/235] Testing: Show top 5 employees by total sales handled...
+  ✓ SUCCESS
+  Answer: No relevant documents found in the knowledge base either.
+
+[86/235] Testing: Which department has the most employees?...
+  ✓ SUCCESS
+  Answer: No relevant documents found in the knowledge base either.
+
+[87/235] Testing: Which department has the highest average salary?...
+  ✓ SUCCESS
+  Answer: No relevant documents found in the knowledge base either.
+
+[88/235] Testing: Show employees sorted by salary highest to lowest...
+  ✓ SUCCESS
+  Answer: The top 5 highest-paid employees are Sunita Rao with a salary of $120,000, Aditya Shah with $105,000, Amit Patel with $95,000, Arjun Mehta with $90,000, and Kavya Reddy with $88,000.
+
+[89/235] Testing: How many total employees are there?...
+  ✓ SUCCESS
+  Answer: No relevant documents found in the knowledge base either.
+
+[90/235] Testing: List employees who joined in the last year...
+  ✓ SUCCESS
+  Answer: The employees who joined in the last year are Rajesh Kumar, Rohan Verma, Priya Sharma, and Karan Malhotra. These employees were hired in 2020 (Rajesh and Priya) or 2022 (Karan), with salaries ranging from $52,000 to $85,000.
+
+[91/235] Testing: Show employees with salary between 40000 and 70000...
+  ✓ SUCCESS
+  Answer: No relevant documents found in the knowledge base either.
+
+[92/235] Testing: Which employee handled the least orders?...
+  ✓ SUCCESS
+  Answer: The employee who handled the least orders is Karan Malhotra, with a total of 23 orders.
+
+[93/235] Testing: Show total salary expense by department...
+  ✓ SUCCESS
+  Answer: No relevant documents found in the knowledge base either.
+
+[94/235] Testing: List employees sorted by hire date...
+  ✓ SUCCESS
+  Answer: All employees have been hired on January 10th, with Rajesh Kumar being the only employee hired on this date.
+
+[95/235] Testing: Who was the most recently hired employee?...
+  ✓ SUCCESS
+  Answer: No relevant documents found in the knowledge base either.
+
+[96/235] Testing: Who was the first employee hired?...
+  ✓ SUCCESS
+  Answer: The first employee hired was Sunita Rao, who joined the company on an unspecified date, as the provided query only returns a single row with the name.
+
+[97/235] Testing: Show employees and their order count in 2024...
+  ✓ SUCCESS
+  Answer: No relevant documents found in the knowledge base either.
+
+[98/235] Testing: 🛒 Product Questions (25+)...
+  ✓ SUCCESS
+  Answer: The top-selling products are the 'Laptop Pro 15' with a total quantity of 18 and total revenue of $1,350,000, followed closely by the 'Wireless Mouse' with 57 units sold and $68,400 in revenue. The 'Webcam HD 1080p' ranks third with 19 units sold and $66,500 in revenue. These products account for a significant portion of total sales, indicating strong demand for high-end electronics and office furniture.
+
+[99/235] Testing: Which product has the highest total quantity sold?...
+  ✓ SUCCESS
+  Answer: The product with the highest total quantity sold is the Ball Pen Set 10, which has sold a total of 70 units.
+
+[100/235] Testing: Show top 5 best selling products...
+  ✗ FAILED: HTTP 500
+
+[101/235] Testing: Show top 10 best selling products...
+  ✓ SUCCESS
+  Answer: No relevant documents found in the knowledge base either.
+
+[102/235] Testing: List all products with their total revenue...
+  ✓ SUCCESS
+  Answer: The top-selling products are laptops and smartphones, with the Laptop Pro 15 generating $1,350,000 in total revenue, followed closely by the Smartphone X12 at $720,000. Other high-revenue items include monitors, tablets, and office equipment, with some lower-value items like notebooks and pens also performing well.
+
+[103/235] Testing: Which product generates the most revenue?...
+  ✓ SUCCESS
+  Answer: The product generating the most revenue is the Laptop Pro 15, with a total revenue of $1,350,000, followed closely by the Monitor 27 inch at $308,000 and the Noise Cancelling Headphones at $225,000. These high-end electronics contribute significantly to the overall revenue.
+
+[104/235] Testing: Show products sold more than 50 units...
+  ✗ FAILED: HTTP 500
+
+[105/235] Testing: Show products sold less than 10 units...
+  ✓ SUCCESS
+  Answer: The following products were sold less than 10 units: Water Purifier, Machine Learning Basics, System Design Interview, and Bookshelf 5-Tier. Among these, the top product with the lowest sales was the Water Purifier with only 1 unit sold. The other products had sales ranging from 2 to 8 units. These low-selling products indicate opportunities for inventory optimization or re-evaluation of demand.
+
+[106/235] Testing: What is the average price of all products?...
+  ✓ SUCCESS
+  Answer: The average price of all products in our database is approximately $12,128.17. This value represents the **average** price of our products.
+
+[107/235] Testing: List products with their total quantity sold...
+  ✓ SUCCESS
+  Answer: The top-selling products are the Ball Pen Set 10 with a total of 70 units sold, followed closely by the Wireless Mouse with 57 units, and the Notebook A4 Pack with 60 units. The Machine Learning Basics and System Design Interview books have sold a notable 8 and 2 units respectively. The remaining products have sold between 1 to 18 units. There isn't an apparent trend or seasonal variation in sales data, as the quantities are relatively consistent across different product categories.
+
+[108/235] Testing: Which product was sold the most in 2024?...
+  ✓ SUCCESS
+  Answer: Based on our analysis of sales data, the product that was sold the most in 2024 was the Ball Pen Set 10, with a total quantity sold of 12 units.
+
+[109/235] Testing: Which product was sold the most in 2023?...
+  ✓ SUCCESS
+  Answer: No relevant documents found in the knowledge base either.
+
+[110/235] Testing: What is the most expensive product?...
+  ✗ FAILED: HTTP 500
+
+[111/235] Testing: What is the cheapest product?...
+  ✗ FAILED: HTTP 500
+
+[112/235] Testing: Show products with price greater than 500...
+  ✓ SUCCESS
+  Answer: The top 5 most expensive products with a price greater than $500 are the Laptop Pro 15 ($75,000), Smartphone X12 ($45,000), Tablet Pro 10 ($30,000), Standing Desk ($35,000), and Monitor 27 inch ($22,000). The total value of these products is over $207,000. No monthly data is available in this dataset.
+
+[113/235] Testing: Show products sorted by revenue highest to lowest...
+  ✓ SUCCESS
+  Answer: No relevant documents found in the knowledge base either.
+
+[114/235] Testing: How many total products are there?...
+  ✓ SUCCESS
+  Answer: Based on the product data, there are a total of 30 products available.
+
+[115/235] Testing: Which product has never been sold?...
+  ✓ SUCCESS
+  Answer: No relevant documents found in the knowledge base either.
+
+[116/235] Testing: Show total quantity sold per product in 2024...
+  ✓ SUCCESS
+  Answer: No relevant documents found in the knowledge base either.
+
+[117/235] Testing: Which product had the highest revenue in Q1 2024?...
+  ✓ SUCCESS
+  Answer: The product with the highest revenue in Q1 2024 was the Laptop Pro 15, generating $225,000 in sales.
+
+[118/235] Testing: Show products with total revenue greater than 10000...
+  ✓ SUCCESS
+  Answer: The top 5 products with total revenue greater than $10,000 are the Laptop Pro 15 ($75,000), Monitor 27 inch ($22,000), Noise Cancelling Headphones ($15,000), External SSD 1TB ($8,000), and Smartphone X12 ($45,000). These electronics dominate the high-revenue segment, with only a few furniture items also meeting the threshold.
+
+[119/235] Testing: List products sorted by price...
+  ✗ FAILED: HTTP 500
+
+[120/235] Testing: Which product was ordered by the most customers?...
+  ✓ SUCCESS
+  Answer: No relevant documents found in the knowledge base either.
+
+[121/235] Testing: Show average quantity sold per product...
+  ✓ SUCCESS
+  Answer: No relevant documents found in the knowledge base either.
+
+[122/235] Testing: Which product has the lowest total sales?...
+  ✓ SUCCESS
+  Answer: The product with the lowest total sales is the 'Machine Learning Basics' book, which has sold for a total of $1298.00. This represents a relatively low value compared to other products on the list.
+
+[123/235] Testing: Show products and their total order count...
+  ✓ SUCCESS
+  Answer: No relevant documents found in the knowledge base either.
+
+[124/235] Testing: 🔗 Complex Join Questions (20+)...
+  ✓ SUCCESS
+  Answer: Based on the sales data for 2023, the top customers by total quantity are Carol White and Jack Anderson, with 6 and 21 orders respectively. The customer with the highest total price is Gina Adams, with a total of $105000.00 for her 3 orders. Overall, the median total price per order is $3198.38, indicating that most customers had significantly lower sales volume but higher prices. There's no apparent monthly trend in the data as it only shows yearly sales.
+
+[125/235] Testing: Show top 5 customers by total sales amount...
+  ✓ SUCCESS
+  Answer: No relevant documents found in the knowledge base either.
+
+[126/235] Testing: Which employee handled the most orders?...
+  ✓ SUCCESS
+  Answer: The employee who handled the most orders was Rajesh Kumar, with a total of 25 orders. The top three employees with the highest number of orders are Rajesh Kumar, Priya Sharma, and Rohan Verma, each handling 24 orders.
+
+[127/235] Testing: Show all customers from Mumbai who placed orders...
+  ✓ SUCCESS
+  Answer: There is one customer from Mumbai who placed an order, and the customer information is as follows: {"customer_id": 1, "name": "Alice Johnson", "email": "alice.johnson@email.com", "city": "Mumbai", "country": "India", "created_at": datetime.date(2022, 1, 15)}.
+
+[128/235] Testing: List customers with their total spending...
+  ✓ SUCCESS
+  Answer: The top 5 customers with the highest total spending are James Nelson ($81,600), Ora Turner ($156,000), Maya Perez ($32,400), Karen Thomas ($24,000), and Cathy Lopez ($32,000). The lowest two customers spent nothing. There is a range of total spending from $0 to $816,000 across the dataset.
+
+[129/235] Testing: Show employees and how many orders they handled...
+  ✓ SUCCESS
+  Answer: The top three employees who handled orders are Priya Sharma, Rajesh Kumar, and Rohan Verma, with a total of 24 + 25 + 24 = 73 orders between them. Karan Malhotra comes in fourth with 23 orders.
+
+[130/235] Testing: Which product was ordered by the most customers?...
+  ✗ FAILED: HTTP 500
+
+[131/235] Testing: Show monthly revenue with order count in 2024...
+  ✓ SUCCESS
+  Answer: Here are the average monthly revenues for each month in 2024, with order counts: January - $45,600, February - $38,666, March - $89,898, April - $45,375, May - $49,800, June - $41,732, July - $50,500, August - $53,066, September - $65,000, October - $80,133, November - $38,332, December - $49,850. Overall, the average monthly revenue was around $51,100, with a range of approximately $29,300 from the lowest to highest monthly revenue.
+
+[132/235] Testing: Show customer name and their most recent order date...
+  ✗ FAILED: HTTP 500
+
+[133/235] Testing: List employees with their total revenue generated...
+  ✗ FAILED: HTTP 500
+
+[134/235] Testing: Show which city generates the most revenue...
+  ✓ SUCCESS
+  Answer: The city generating the most revenue is Bareilly, with a total revenue of ₹242,000.00, closely followed by Ghaziabad and Chandigarh, both having a significant lead over other cities in terms of their total revenue.
+
+[135/235] Testing: Which department employees generate the most sales?...
+  ✓ SUCCESS
+  Answer: No relevant documents found in the knowledge base either.
+
+[136/235] Testing: Show product name and the customers who bought it...
+  ✗ FAILED: HTTP 500
+
+[137/235] Testing: List top 5 cities by total order value...
+  ✓ SUCCESS
+  Answer: The top 5 cities by total order value are: Bareilly with a total of $242,000, Ghaziabad with $201,900, Chandigarh with $187,797, Mumbai with $160,400, and Allahabad with $157,000. These cities collectively contributed to the highest revenue from sales.
+
+[138/235] Testing: Show employees who handled orders worth more than 100000...
+  ✓ SUCCESS
+  Answer: No relevant documents found in the knowledge base either.
+
+[139/235] Testing: Which customer bought which product?...
+  ✓ SUCCESS
+  Answer: Each customer bought a variety of products, with some customers purchasing multiple items from the same product category. Notably, Customer 3 purchased 5 Notebooks A4 Pack and Customer 10 purchased 20 Sticky Notes Packs, indicating a high demand for these products. Meanwhile, Customers 1 and 8 each bought 2 Laptop Pros and 3 Wireless Mice respectively, highlighting the popularity of these items. Overall, the data suggests a diverse customer base with varying product preferences.
+
+[140/235] Testing: Show total revenue per employee per month in 2024...
+  ✓ SUCCESS
+  Answer: No relevant documents found in the knowledge base either.
+
+[141/235] Testing: List customers and the products they ordered...
+  ✓ SUCCESS
+  Answer: No relevant documents found in the knowledge base either.
+
+[142/235] Testing: Show top performing employee in each department...
+  ✓ SUCCESS
+  Answer: No relevant documents found in the knowledge base either.
+
+[143/235] Testing: Which product is most popular in Mumbai?...
+  ✓ SUCCESS
+  Answer: No relevant documents found in the knowledge base either.
+
+[144/235] Testing: Show customer spending trends by month...
+  ✗ FAILED: HTTP 500
+
+[145/235] Testing: 📅 Temporal / Date Questions (20+)...
+  ✓ SUCCESS
+  Answer: No relevant documents found in the knowledge base either.
+
+[146/235] Testing: Show all orders placed in 2024...
+  ✗ FAILED: HTTP 500
+
+[147/235] Testing: Show all orders placed in 2023...
+  ✓ SUCCESS
+  Answer: No relevant documents found in the knowledge base either.
+
+[148/235] Testing: How many orders were placed last year?...
+  ✓ SUCCESS
+  Answer: There were 33 orders placed by employees last year, specifically in the year 2023.
+
+[149/235] Testing: List orders placed in January 2024...
+  ✓ SUCCESS
+  Answer: There are 6 orders placed in January 2024, with all of them having the same order date (January 4th and 16th). The orders belong to customers with IDs 34 and 35, and were processed by employees with IDs 2, 1, and 11. These repeat sales indicate a possible pattern of business during this month.
+
+[150/235] Testing: List orders placed in Q1 2024...
+  ✓ SUCCESS
+  Answer: No relevant documents found in the knowledge base either.
+
+[151/235] Testing: List orders placed in Q2 2023...
+  ✓ SUCCESS
+  Answer: No relevant documents found in the knowledge base either.
+
+[152/235] Testing: What is the total revenue in Q1 2024?...
+  ✓ SUCCESS
+  Answer: No relevant documents found in the knowledge base either.
+
+[153/235] Testing: Which month had the highest sales in 2024?...
+  ✓ SUCCESS
+  Answer: No relevant documents found in the knowledge base either.
+
+[154/235] Testing: Show total sales by month in 2023...
+  ✓ SUCCESS
+  Answer: No relevant documents found in the knowledge base either.
+
+[155/235] Testing: Show revenue comparison between 2023 and 2024...
+  ✓ SUCCESS
+  Answer: No relevant documents found in the knowledge base either.
+
+[156/235] Testing: List employees hired in 2023...
+  ✓ SUCCESS
+  Answer: Based on the data, there are 33 employees hired in 2023 from the Sales department. The top roles are Sales Manager and Sales Executive, with 2 and 11 employees respectively. The average salary for these employees is $63750.00. Notably, the hire dates span across different years (2020-2022), indicating that some employees were hired before 2023.
+
+[157/235] Testing: List employees hired in 2024...
+  ✓ SUCCESS
+  Answer: No relevant documents found in the knowledge base either.
+
+[158/235] Testing: Which product was sold the most in 2024?...
+  ✓ SUCCESS
+  Answer: The product that was sold the most in 2024 was the Ball Pen Set 10, with a total of 45 units sold. The top 5 best-selling products were the Ball Pen Set 10, Notebook A4 Pack (37), Wireless Mouse (35), Webcam HD 1080p (10), and Laptop Pro 15 (9). There is no apparent monthly trend in sales data, but some categories appear to have higher sales than others, such as office supplies.
+
+[159/235] Testing: Show orders placed between January and March 2024...
+  ✓ SUCCESS
+  Answer: We have found 16 orders placed between January and March 2024, with most of them being completed on the same date. The top customers are customer_id 34 and customer_id 35, who each had two orders in this time period. The employees involved were employee_id 2, employee_id 1, and employee_id 11, with employee_id 15 also contributing to some of these orders.
+
+[160/235] Testing: How many orders were placed per quarter in 2023?...
+  ✓ SUCCESS
+  Answer: In 2023, a total of 10 orders were placed per quarter across the dataset. In terms of order year and month, February 2023 had 3 orders, January 2023 also had 3 orders, while March 2023 saw 1 and 2 orders. Moving into 2024, there is an increase in quarternd January having 4 orders each, and March having 3 orders. Lastly, for the year 2025, there are 5 orders per quarter across February, January, and March.
+
+[161/235] Testing: Show monthly order count in 2024...
+  ✗ FAILED: HTTP 500
+
+[162/235] Testing: Which quarter had the highest revenue?...
+  ✓ SUCCESS
+  Answer: The highest revenue quarter was Q2 2025, with a total revenue of $246,500.
+
+[163/235] Testing: Show daily sales total for January 2024...
+  ✓ SUCCESS
+  Answer: No relevant documents found in the knowledge base either.
+
+[164/235] Testing: List customers who joined in 2023...
+  ✗ FAILED: HTTP 500
+
+[165/235] Testing: Show year over year revenue growth...
+  ✓ SUCCESS
+  Answer: No relevant documents found in the knowledge base either.
+
+[166/235] Testing: How many total customers are there?...
+  ✓ SUCCESS
+  Answer: No relevant documents found in the knowledge base either.
+
+[167/235] Testing: How many total orders are there?...
+  ✓ SUCCESS
+  Answer: {
+  "answer": "There are 96 total orders in our database, indicating a steady volume of customer transactions.",
+  "summary": "Total orders"
+
+[168/235] Testing: How many total employees are there?...
+  ✓ SUCCESS
+  Answer: Based on the employee data, there are a total of 20 employees in the system.
+
+[169/235] Testing: How many total products are there?...
+  ✓ SUCCESS
+  Answer: There are a total of 30 products in your database.
+
+[170/235] Testing: What is the total revenue across all time?...
+  ✓ SUCCESS
+  Answer: No relevant documents found in the knowledge base either.
+
+[171/235] Testing: What is the average order value?...
+  ✓ SUCCESS
+  Answer: {
+  "answer": "The average order value from our sales data is \$15,349.45, indicating that the customers on average spend around this amount per order.",
+  "summary": "Average order value: $15,349.45"
+}
+
+[172/235] Testing: What is the maximum order amount?...
+  ✓ SUCCESS
+  Answer: No relevant documents found in the knowledge base either.
+
+[173/235] Testing: What is the minimum order amount?...
+  ✗ FAILED: HTTP 500
+
+[174/235] Testing: What is the average salary of all employees?...
+  ✓ SUCCESS
+  Answer: The average salary of all employees is $70,250 per year, based on the available data.
+
+[175/235] Testing: How many orders are pending?...
+  ✓ SUCCESS
+  Answer: There are currently 0 orders pending.
+
+[176/235] Testing: How many orders are completed?...
+  ✓ SUCCESS
+  Answer: Based on the completed orders data, there are 90 distinct order IDs, indicating that only one unique order was marked as completed. This suggests a very low rate of completion among all orders.
+
+[177/235] Testing: How many orders are cancelled?...
+  ✓ SUCCESS
+  Answer: No relevant documents found in the knowledge base either.
+
+[178/235] Testing: What is the total quantity of all products sold?...
+  ✗ FAILED: HTTP 500
+
+[179/235] Testing: What is the average number of orders per customer?...
+  ✗ FAILED: HTTP 500
+
+[180/235] Testing: How many customers have placed at least one order?...
+  ✓ SUCCESS
+  Answer: Based on the customer data, at least one order was placed by 50 unique customers out of a total customer base.
+
+[181/235] Testing: 📌 Grand Total — 160+ Questions...
+  ✓ SUCCESS
+  Answer: No relevant documents found in the knowledge base either.
+
+[182/235] Testing: Category     Count...
+  ✓ SUCCESS
+  Answer: No relevant documents found in the knowledge base either.
+
+[183/235] Testing: Customer Questions   25+...
+  ✓ SUCCESS
+  Answer: The customer questions from orders placed more than 25 years ago are mostly from repeat customers, with many individuals listed multiple times. The top 5 most frequent customers by name are: Alice Johnson (2), Bob Smith (2), Carol White (2), David Brown (2), and Eva Davis (2). These customers have made a total of 96 orders over the past 25+ years.
+
+[184/235] Testing: Order Questions      25+...
+  ✓ SUCCESS
+  Answer: No relevant documents found in the knowledge base either.
+
+[185/235] Testing: Sales Questions      25+...
+  ✓ SUCCESS
+  Answer: No relevant documents found in the knowledge base either.
+
+[186/235] Testing: Employee Questions   25+...
+  ✓ SUCCESS
+  Answer: No relevant documents found in the knowledge base either.
+
+[187/235] Testing: Product Questions    25+...
+  ✗ FAILED: HTTP 500
+
+[188/235] Testing: Complex Join Questions       20+...
+  ✓ SUCCESS
+  Answer: No relevant documents found in the knowledge base either.
+
+[189/235] Testing: Temporal Questions   20+...
+  ✓ SUCCESS
+  Answer: {
+  "answer": "The top-selling product in January was product ID 16, with a total quantity of 5 units sold on January 20th. In contrast, the least popular products were those with unique IDs like 7 and 12, which had only 1 unit sold each on February 3rd. The sales volume increases over time, peaking in April with products ID 18 having 20 units sold on April 2nd.",
+  "summary": "Top product in January was ID 16 with 5 units."
+
+[190/235] Testing: Aggregation Questions        15+...
+  ✓ SUCCESS
+  Answer: The top 5 customers with the highest total sales in 2023 were Henry Moore ($153,600), Gina Adams ($105,000), and Yara Young ($79,800) followed closely by Quinn Robinson ($79,400). The average total sales per customer was $44,115. Sales totals ranged from $29,900 to $153,600 across the top 100 customers.
+
+[191/235] Testing: Total        160+...
+  ✓ SUCCESS
+  Answer: No relevant documents found in the knowledge base either.
+
+[192/235] Testing: 🎯 Best Questions to Demo in Interview...
+  ✓ SUCCESS
+  Answer: No relevant documents found in the knowledge base either.
+
+[193/235] Testing: These 10 questions best showcase all features:...
+  ✓ SUCCESS
+  Answer: No relevant documents found in the knowledge base either.
+
+[194/235] Testing: 1. Show top 5 customers by total sales amount         ← JOIN...
+  ✓ SUCCESS
+  Answer: No relevant documents found in the knowledge base either.
+
+[195/235] Testing: 2. What is the total revenue in 2024?                 ← TEMP...
+  ✗ FAILED: HTTP 500
+
+[196/235] Testing: 3. Which employee handled the most orders?            ← JOIN...
+  ✓ SUCCESS
+  Answer: The employee who handled the most orders was Rajesh Kumar, with a total of 25 orders, followed closely by Priya Sharma and Rohan Verma, both of whom handled 24 orders each.
+
+[197/235] Testing: 4. Show average sales per month in 2023?              ← TEMP...
+  ✓ SUCCESS
+  Answer: The average sales per month in 2023 ranged from approximately $2,016 to over $51,500, with an overall average of $20,049.66. This indicates a significant variation in sales across different months, suggesting that some months were much more profitable than others.
+
+[198/235] Testing: 5. Count orders by status                             ← GROU...
+  ✓ SUCCESS
+  Answer: No relevant documents found in the knowledge base either.
+
+[199/235] Testing: 6. Which product has highest total quantity sold?     ← AGG...
+  ✓ SUCCESS
+  Answer: The top-selling product with the highest total quantity sold is the 'Ball Pen Set 10', accounting for over 12,000 units sold, followed closely by the 'Notebook A4 Pack' and the 'Wireless Mouse', both selling around 9,000 units. The remaining top 20 products have sold between 3,000 to 8,000 units each.
+
+[200/235] Testing: 7. Show all employees with salary greater than 50000  ← FILT...
+  ✓ SUCCESS
+  Answer: The following employees have a salary greater than $50,000: Rajesh Kumar ($85,000), Amit Patel ($95,000), Sunita Rao ($120,000), Vikram Singh ($80,000), Arjun Mehta ($90,000), Ravi Iyer ($75,000), Divya Bose ($70,000), Lakshmi Menon ($65,000), Rohan Verma ($72,000), Aditya Shah ($105,000), Kavya Reddy ($88,000).   
+
+[201/235] Testing: 8. Show total sales by month in 2024                  ← TEMP...
+  ✓ SUCCESS
+  Answer: No relevant documents found in the knowledge base either.
+
+[202/235] Testing: 9. Which city has the most customers?                 ← GROU...
+  ✗ FAILED: HTTP 500
+
+[203/235] Testing: 10. Show top 5 employees by total sales handled       ← JOIN...
+  ✓ SUCCESS
+  Answer: The top 5 employees by total sales handled are: Rajesh Kumar with $1,350,000 in sales, followed closely by Ravi Iyer with $720,000, Vikram Singh with $308,000, Ananya Desai with $240,000, and Neha Gupta with $225,000. These top performers make up a significant portion of the total sales, highlighting their importance to the company's revenue.
+
+[204/235] Testing: These 10 cover every required query type from your assignmen...
+  ✓ SUCCESS
+  Answer: The data shows that Carol White has purchased the most Notebook A4 Packs, with a total quantity of 5 and an average price of $250. Meanwhile, Eva Davis has purchased the most expensive item, the Smartphone X12, which had an average price of $45,000 and was sold once in 2023.
+
+[205/235] Testing: **Customers**...
+  ✗ FAILED: HTTP 500
+
+[206/235] Testing: - Who are the top 5 customers by total sales?...
+  ✓ SUCCESS
+  Answer: No relevant documents found in the knowledge base either.
+
+[207/235] Testing: - List all customers from Mumbai...
+  ✓ SUCCESS
+  Answer: We found one customer from Mumbai, with a customer ID of 1, named Alice Johnson, and an email address of alice.johnson@email.com. This customer was created on January 15, 2022.
+
+[208/235] Testing: - How many customers joined in 2024?...
+  ✓ SUCCESS
+  Answer: According to our data analysis, there were 22 customers who joined in the year 2024.
+
+[209/235] Testing: - Which customer placed the most orders?...
+  ✓ SUCCESS
+  Answer: The customer who placed the most orders is Derek Hill, with a total of 2 orders.
+
+[210/235] Testing: **Sales & Revenue**...
+  ✓ SUCCESS
+  Answer: No relevant documents found in the knowledge base either.
+
+[211/235] Testing: - What is the total revenue in 2024?...
+  ✓ SUCCESS
+  Answer: The total revenue for sales made in 2024 was $1,642,641.00, calculated by summing up the total prices of all orders from that year.
+
+[212/235] Testing: - What was the monthly revenue for 2023?...
+  ✗ FAILED: HTTP 500
+
+[213/235] Testing: - Which month had the highest sales?...
+  ✗ FAILED: HTTP 500
+
+[214/235] Testing: - What is the average order value?...
+  ✓ SUCCESS
+  Answer: No relevant documents found in the knowledge base either.
+
+[215/235] Testing: - Total revenue by product category?...
+  ✓ SUCCESS
+  Answer: The total revenue by product category shows that Electronics accounts for the largest share, with a total revenue of $3,153,000.00, closely followed by Furniture with $247,000.00. The remaining categories, Appliances, Stationery, and Books, contribute significantly less to the overall revenue. No significant trend or seasonal variation is apparent in this data.
+
+[216/235] Testing: **Products**...
+  ✓ SUCCESS
+  Answer: No relevant documents found in the knowledge base either.
+
+[217/235] Testing: - Which product sold the most?...
+  ✓ SUCCESS
+  Answer: The top-selling product in our sales data is the Ball Pen Set 10, with a total of 70 units sold, followed closely by the Notebook A4 Pack with 60 units sold.
+
+[218/235] Testing: - List all Electronics products with price above 10000...
+  ✓ SUCCESS
+  Answer: The list of electronics products with prices above $10,000 includes the Laptop Pro 15 ($75,000), Monitor 27 inch ($22,000), Noise Cancelling Headphones ($15,000), Smartphone X12 ($45,000), and Tablet Pro 10 ($30,000). There are 58 total products meeting this criteria. The most expensive product is the Laptop Pro 15 with a price of $75,000.
+
+[219/235] Testing: - Which product has the lowest stock?...
+  ✓ SUCCESS
+  Answer: No relevant documents found in the knowledge base either.
+
+[220/235] Testing: - Top 5 best selling products by quantity?...
+  ✗ FAILED: HTTP 500
+
+[221/235] Testing: **Orders**...
+  ✓ SUCCESS
+  Answer: No relevant documents found in the knowledge base either.
+
+[222/235] Testing: - How many orders were cancelled?...
+  ✓ SUCCESS
+  Answer: According to the data, there were 6 orders that were cancelled.
+
+[223/235] Testing: - How many orders were placed in Q1 2024?...
+  ✗ FAILED: HTTP 500
+
+[224/235] Testing: - List all completed orders in March 2025?...
+  ✓ SUCCESS
+  Answer: No relevant documents found in the knowledge base either.
+
+[225/235] Testing: - Which employee handled the most orders?...
+  ✗ FAILED: HTTP 500
+
+[226/235] Testing: **Employees**...
+  ✓ SUCCESS
+  Answer: No relevant documents found in the knowledge base either.
+
+[227/235] Testing: - List all employees in the Sales department...
+  ✓ SUCCESS
+  Answer: No relevant documents found in the knowledge base either.
+
+[228/235] Testing: - Who is the highest paid employee?...
+  ✓ SUCCESS
+  Answer: The highest paid employee at the company is Sunita Rao, who earns a salary of $120,000.00 per year.
+
+[229/235] Testing: - How many employees were hired in 2022?...
+  ✓ SUCCESS
+  Answer: No relevant documents found in the knowledge base either.
+
+[230/235] Testing: - Average salary by department?...
+  ✓ SUCCESS
+  Answer: No relevant documents found in the knowledge base either.
+
+[231/235] Testing: **Joins / Combined**...
+  ✓ SUCCESS
+  Answer: No relevant documents found in the knowledge base either.
+
+[232/235] Testing: - Which city generates the most revenue?...
+  ✓ SUCCESS
+  Answer: The city that generates the most revenue is Bareilly, with a total revenue of $242,000.00, followed closely by Ghaziabad with a total revenue of $201,900.00. Other top-generating cities include Chandigarh, Mumbai, and Allahabad.
+
+[233/235] Testing: - Which employee closed the most sales?...
+  ✓ SUCCESS
+  Answer: No relevant documents found in the knowledge base either.
+
+[234/235] Testing: - Top selling product per category?...
+  ✓ SUCCESS
+  Answer: No relevant documents found in the knowledge base either.
+
+[235/235] Testing: - Which customer bought the most Electronics?...
+  ✓ SUCCESS
+  Answer: No relevant documents found in the knowledge base either.
+
+
+================================================================================
+TEST COMPLETE
+================================================================================
+Working: 201/235
+Failed: 34/235
+
+Report saved to: test_results.txt
+
+Creating backup: ../questions.txt.backup
+Updating ../questions.txt with only working questions...
+✓ questions.txt updated with working questions only
+PS C:\multiagent-rag-main\multiagent-rag-project\multiagent-rag\backend>
